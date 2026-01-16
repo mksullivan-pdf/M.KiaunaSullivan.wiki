@@ -16,4 +16,8 @@ Below is what a table should look like if it is formatted correctly. Remember to
 --- | ---
 | Markell Catalina | The son of Primrose Catalina. The crowned prince of Doncaster. |
 | Soleil Magnolia | Princess of the Magnolia courts. Destined to marry Markell Catalina. Daughter of Dahlia Magnolia. |
+| Hazel-Lily Hyacinth | Best friend of Soleil. A total Book worm. |
+| Elijah Budgerigar | Best friend of Markell Catalina. | 
+
+# **Uploading Files and Images**
 
