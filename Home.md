@@ -21,7 +21,11 @@ Below is what a table should look like if it is formatted correctly. Remember to
 
 # **Uploading Files and Images**
 
-If is is your first time uploading an image, go to the coding page under "Quick Setup." Once you find that, click on "Upload Existing File" to add photos. (I still don't know how to add a photo to this part of the documentation yet. hmmm.)
+If is is your first time uploading an image, go to the coding page under "Quick Setup." Once you find that, click on "Upload Existing File" to add photos. Once you have your photo uploaded to GitHub then you must copy that link and then add it to the add photo option
+
+! + [ NAME OF PHOTO ] + ( INSERT LINK OF PHOTO HERE ) = 
+
+![Citron Crested Cockatoo](https://github.com/mksullivan-pdf/M.KiaunaSullivan/blob/main/cockatoo.webp)
 
 # Create a Mail Link
 
@@ -29,4 +33,4 @@ If is is your first time uploading an image, go to the coding page under "Quick 
 
 [] These brackets are what you are**naming** the link.
 
--( )- Parenthiesis are for the actual link it's self. --Note: If you are wanting someone to send you a direct email, then add mailto:. ( EX: mailto:test@gmail.com )
+-( )- Parenthesis are for the actual link it's self. --Note: If you are wanting someone to send you a direct email, then add mailto:. ( EX: mailto:test@gmail.com )
