@@ -12,12 +12,21 @@ You can change the sixe of your headings depending on how many pound signs you a
 
 Below is what a table should look like if it is formatted correctly. Remember to use the straight symbol (|) and add a space. Spaces should be in between all text and straights to ensure that the table renders correctly. **Do not forget!!* the second line after the headers of your table (--- | ---). If you do not do this correctly, the table will not render properly. 
 
-| **Character Name** | **Character Description** |
+| **Consol** | **Favorite Video Games** |
 --- | ---
-| Markell Catalina | The son of Primrose Catalina. The crowned prince of Doncaster. |
-| Soleil Magnolia | Princess of the Magnolia courts. Destined to marry Markell Catalina. Daughter of Dahlia Magnolia. |
-| Hazel-Lily Hyacinth | Best friend of Soleil. A total Book worm. |
-| Elijah Budgerigar | Best friend of Markell Catalina. | 
+| Nintendo Switch | Stardew Valley, Mario Kart, Legend of Zelda: Breath of the Wild |
+| PC | The Sims 4, Mabinogi, Roblox |
+| Nintendo 3DS | Animal Crossing: A New Beginning, Rhythm Heaven, Picross 3D |
+| Tablet | Archero 2 | 
 
 # **Uploading Files and Images**
 
+If is is your first time uploading an image, go to the coding page under "Quick Setup." Once you find that, click on "Upload Existing File" to add photos. (I still don't know how to add a photo to this part of the documentation yet. hmmm.)
+
+# Create a Mail Link
+
+[kiauna.mks@gmail.com](mailto:kiauna.mks@gmail.com)
+
+[] These brackets are what you are**naming** the link.
+
+-( )- Parenthiesis are for the actual link it's self. --Note: If you are wanting someone to send you a direct email, then add mailto:. ( EX: mailto:test@gmail.com )
